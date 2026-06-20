@@ -1,0 +1,28 @@
+# Ignore data sets and zip archives
+*.zip
+*.tar.gz
+*.tgz
+*.rar
+
+# Ignore large features data and model weights
+*.pth
+*.pkl
+*.xlsx
+*.csv
+*.h5
+*.onnx
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.vscode/
+
+# Specific datasets/data folders if they exist
+data/
+datasets/
+Dataset/
+Dataset*/
+*Dataset*
